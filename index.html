@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Privacy Policy for all Aicutie Games — what data we collect, children's privacy, your rights, and how to delete your account and data.">
+<link rel="icon" href="data:,">
+<title>Aicutie Games — Privacy Policy</title>
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#f5f5f7; --surface:#ffffff; --surface-2:#fbfbfd;
+    --text:#1d1d1f; --muted:#6e6e73; --faint:#86868b;
+    --line:rgba(0,0,0,.08); --link:#0066cc; --accent:#0071e3;
+    --accent-text:#ffffff; --chip:#eef4fb; --good:#137333; --good-bg:#e6f4ea;
+    --warn-bg:#fef7e0; --warn-text:#7a5b00;
+    --shadow:0 4px 24px rgba(0,0,0,.05);
+    --radius:22px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#000000; --surface:#1d1d1f; --surface-2:#161617;
+      --text:#f5f5f7; --muted:#a1a1a6; --faint:#86868b;
+      --line:rgba(255,255,255,.12); --link:#2997ff; --accent:#2997ff;
+      --accent-text:#ffffff; --chip:#12283f; --good:#81c995; --good-bg:#123524;
+      --warn-bg:#3a3005; --warn-text:#fdd663;
+      --shadow:0 4px 24px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:17px; line-height:1.55; letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--link); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  /* ---------- Hero ---------- */
+  header.hero{padding:72px 0 40px;text-align:center}
+  .eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  h1{font-size:clamp(40px,7vw,64px);line-height:1.05;font-weight:700;letter-spacing:-.025em;margin:0 0 18px}
+  .hero p.lede{font-size:clamp(19px,3vw,24px);line-height:1.4;color:var(--muted);max-width:680px;margin:0 auto 26px;font-weight:400}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .meta span{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--muted)}
+  .meta strong{color:var(--text);font-weight:600}
+
+  /* ---------- At a glance ---------- */
+  .glance{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:8px 28px;margin:14px 0 34px}
+  .glance h2{font-size:21px;font-weight:700;letter-spacing:-.02em;margin:22px 0 6px}
+  .glance ul{list-style:none;margin:0;padding:0}
+  .glance li{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-top:1px solid var(--line)}
+  .glance li:first-child{border-top:none}
+  .tick{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--good-bg);color:var(--good);display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .tick svg{width:14px;height:14px}
+  .glance li p{margin:0}
+  .glance li strong{font-weight:600}
+
+  /* ---------- Layout ---------- */
+  .layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;align-items:start;padding-bottom:70px}
+  nav.toc{position:sticky;top:24px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 10px;box-shadow:var(--shadow)}
+  nav.toc h2{font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--faint);margin:2px 12px 10px}
+  nav.toc a{display:flex;align-items:center;min-height:38px;padding:6px 12px;border-radius:10px;color:var(--text);font-size:15px;line-height:1.3}
+  nav.toc a:hover{background:var(--chip);text-decoration:none}
+  nav.toc a.active{background:var(--chip);color:var(--link);font-weight:600}
+  nav.toc .num{color:var(--faint);font-size:13px;width:24px;flex:0 0 auto;font-variant-numeric:tabular-nums}
+
+  main{min-width:0}
+  section{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:34px 36px;margin-bottom:22px;scroll-margin-top:24px}
+  section h2{font-size:28px;line-height:1.15;font-weight:700;letter-spacing:-.022em;margin:0 0 14px}
+  section h2 .num{color:var(--faint);font-weight:600;margin-right:10px}
+  section h3{font-size:19px;font-weight:600;letter-spacing:-.015em;margin:26px 0 8px}
+  section p{margin:0 0 14px;color:var(--text)}
+  section p:last-child{margin-bottom:0}
+  section ul,section ol{margin:0 0 14px;padding-left:22px}
+  section li{margin-bottom:7px}
+  section li:last-child{margin-bottom:0}
+  .muted{color:var(--muted)}
+  .games{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 4px;padding:0;list-style:none}
+  .games li{margin:0;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:15px;font-weight:500}
+
+  .callout{border-radius:16px;padding:18px 20px;margin:18px 0;background:var(--chip)}
+  .callout p{margin:0}
+  .callout.warn{background:var(--warn-bg);color:var(--warn-text)}
+  .callout.warn strong{color:var(--warn-text)}
+
+  /* Data table -> stacked rows */
+  .data-rows{border-top:1px solid var(--line);margin-top:18px}
+  .data-row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 26px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .data-row h3{margin:0;font-size:17px}
+  .data-row p{margin:0 0 6px}
+  .data-row .why{color:var(--muted);font-size:15px;margin:0}
+  .data-row .why strong{color:var(--text);font-weight:600}
+
+  /* Rights */
+  .rights{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+  .right{background:var(--surface-2);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .right h3{margin:0 0 8px;font-size:17px}
+  .right p,.right li{font-size:15px}
+  .right ul{margin:0;padding-left:19px}
+
+  /* Delete steps */
+  .steps{list-style:none;counter-reset:step;padding:0;margin:20px 0}
+  .steps li{counter-increment:step;display:flex;gap:16px;margin-bottom:18px;align-items:flex-start}
+  .steps li::before{content:counter(step);flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-text);font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .steps p{margin:0}
+  .btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:999px;font-size:16px;font-weight:500;border:1px solid transparent;cursor:pointer;font-family:inherit}
+  .btn-primary{background:var(--accent);color:var(--accent-text)}
+  .btn-primary:hover{text-decoration:none;opacity:.88}
+  .btn-secondary{background:transparent;color:var(--link);border-color:var(--line)}
+  .btn-secondary:hover{text-decoration:none;background:var(--chip)}
+  .copied{font-size:14px;color:var(--good);align-self:center;opacity:0;transition:opacity .25s}
+  .copied.show{opacity:1}
+  .email-line{font-size:18px;font-weight:600;word-break:break-all}
+
+  footer{padding:10px 0 56px;text-align:center;color:var(--faint);font-size:14px}
+  footer p{margin:0 0 6px}
+  .top-link{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px}
+
+  @media (max-width:860px){
+    header.hero{padding:48px 0 30px}
+    .layout{grid-template-columns:minmax(0,1fr);gap:22px}
+    nav.toc{position:static;padding:14px}
+    nav.toc .toc-links{display:flex;flex-wrap:wrap;gap:6px}
+    nav.toc a{min-height:40px;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px}
+    nav.toc .num{display:none}
+    section{padding:28px 22px}
+    .glance{padding:4px 20px}
+    .data-row{grid-template-columns:minmax(0,1fr)}
+    .rights{grid-template-columns:minmax(0,1fr)}
+    .btn-row .btn{flex:1 1 100%}
+  }
+  @media print{
+    body{background:#fff;color:#000;font-size:12pt}
+    nav.toc,.btn-row,.top-link{display:none}
+    .layout{grid-template-columns:1fr}
+    section,.glance{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
+    header.hero{padding:24px 0 16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero" id="top">
+    <p class="eyebrow">Aicutie Games</p>
+    <h1>Privacy Policy</h1>
+    <p class="lede">What data our games collect, why we collect it, and how you can see it, correct it, or have it deleted — in plain language.</p>
+    <div class="meta">
+      <span>Effective <strong>27 December 2026</strong></span>
+      <span>Last updated <strong>27 December 2026</strong></span>
+    </div>
+  </header>
+
+  <div class="glance" aria-label="Summary">
+    <h2>At a glance</h2>
+    <ul>
+      <li>
+        <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <p><strong>Voice is live only.</strong> When you turn your microphone on in a game, other players hear you in real time. We do not record or store your voice.</p>
+      </li>
+      <li>
+        <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <p><strong>No ads right now.</strong> As of the date above, our games do not show third-party ads, and we do not use your data for ad targeting.</p>
+      </li>
+      <li>
+        <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <p><strong>We do not sell your personal data.</strong> Data is shared only with the service providers that run the games, such as Google Firebase and itch.io.</p>
+      </li>
+      <li>
+        <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <p><strong>Children need a parent&rsquo;s permission.</strong> ABC Balloon Pop is made for young children, and a parent or guardian must agree before a child uses Google sign-in or cloud save.</p>
+      </li>
+      <li>
+        <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <p><strong>You can ask us to delete your data</strong> at any time by email. <a href="#delete">See how</a>.</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <div class="toc-links">
+        <a href="#scope"><span class="num">1</span>Games covered</a>
+        <a href="#collect"><span class="num">2</span>Data we collect</a>
+        <a href="#voice-chat"><span class="num">3</span>Voice &amp; chat</a>
+        <a href="#children"><span class="num">4</span>Children</a>
+        <a href="#use"><span class="num">5</span>How we use data</a>
+        <a href="#providers"><span class="num">6</span>Service providers</a>
+        <a href="#ads-coins"><span class="num">7</span>Ads &amp; coins</a>
+        <a href="#retention"><span class="num">8</span>Keeping &amp; protecting data</a>
+        <a href="#rights"><span class="num">9</span>Your rights</a>
+        <a href="#delete"><span class="num">10</span>Delete your data</a>
+        <a href="#changes"><span class="num">11</span>Changes</a>
+        <a href="#contact"><span class="num">12</span>Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <section id="scope">
+        <h2><span class="num">1</span>Games covered</h2>
+        <p>This Privacy Policy applies to all games published by <strong>Aicutie Games</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;), wherever you play them. It currently covers:</p>
+        <ul class="games">
+          <li>Samosa Rain</li>
+          <li>Arrow Escape Puzzle</li>
+          <li>ABC Balloon Pop</li>
+          <li>Ludo Voice Party</li>
+          <li>Free City Life</li>
+          <li>Lucknow City Life</li>
+          <li>Lucknow City Life 3D</li>
+        </ul>
+        <p class="muted">If we release a new game, this policy applies to it too, unless that game shows its own policy. Not every game uses every feature described here — for example, only some games have chat or voice. Each section says where it applies.</p>
+      </section>
+
+      <section id="collect">
+        <h2><span class="num">2</span>Data we collect</h2>
+        <p>We collect only the data a game needs to work: to sign you in, save your progress, and let you play with other people. Here is exactly what that means.</p>
+
+        <div class="data-rows">
+          <div class="data-row">
+            <h3>Google sign-in</h3>
+            <div>
+              <p>If you choose to sign in with Google, we receive your <strong>name</strong>, <strong>email address</strong>, and a <strong>unique Google user ID (UID)</strong> from Google. We never see or store your Google password.</p>
+              <p class="why"><strong>Why:</strong> to create your player account and keep your saved progress linked to you across devices.</p>
+            </div>
+          </div>
+
+          <div class="data-row">
+            <h3>Guest play</h3>
+            <div>
+              <p>If you play as a guest, the game creates a <strong>guest ID</strong> and saves your <strong>progress, scores, levels, and settings</strong> against that ID, on your device and/or in cloud save.</p>
+              <p class="why"><strong>Why:</strong> so you can keep playing where you left off without an account. If you clear your browser or app storage, guest access on that device may be lost.</p>
+            </div>
+          </div>
+
+          <div class="data-row">
+            <h3>Gameplay</h3>
+            <div>
+              <p>Your <strong>progress, scores, levels completed, virtual coins</strong>, and items or settings you unlock or choose inside a game.</p>
+              <p class="why"><strong>Why:</strong> to run the game, save your place, and show your coins and achievements correctly.</p>
+            </div>
+          </div>
+
+          <div class="data-row">
+            <h3>Friends &amp; multiplayer</h3>
+            <div>
+              <p>In games with social features, your <strong>player name or ID</strong>, your <strong>friends list</strong>, and basic <strong>multiplayer activity</strong> (such as joining a room or a match).</p>
+              <p class="why"><strong>Why:</strong> so you can find friends, invite them, and play together. Other players can see your player name and in-game activity in shared rooms.</p>
+            </div>
+          </div>
+
+          <div class="data-row">
+            <h3>Chat messages</h3>
+            <div>
+              <p>In games with text chat, the <strong>messages you type and send</strong>.</p>
+              <p class="why"><strong>Why:</strong> to deliver your message to the other players in that game or room. Messages you send are visible to those players — please never share personal information in chat. See <a href="#voice-chat">Voice &amp; chat</a>.</p>
+            </div>
+          </div>
+
+          <div class="data-row">
+            <h3>Microphone voice</h3>
+            <div>
+              <p>In games with voice chat, your voice is transmitted <strong>live</strong> to other players only while your microphone is on. <strong>We do not record or store voice audio.</strong></p>
+              <p class="why"><strong>Why:</strong> so players in the same game can talk to each other in real time. See <a href="#voice-chat">Voice &amp; chat</a>.</p>
+            </div>
+          </div>
+
+          <div class="data-row">
+            <h3>Technical data</h3>
+            <div>
+              <p>Our service providers may automatically process basic technical information needed to deliver the games, such as <strong>device and browser type, IP address, and error information</strong> when something goes wrong.</p>
+              <p class="why"><strong>Why:</strong> to load the game, keep it secure, and fix bugs.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <p><strong>What we do not ask for:</strong> we do not ask you for your password, one-time codes (OTPs), bank or card details, or government ID numbers inside our games. Never share these with anyone in chat — we will never ask for them.</p>
+        </div>
+      </section>
+
+      <section id="voice-chat">
+        <h2><span class="num">3</span>Voice &amp; chat</h2>
+        <h3>Voice is live, never recorded by us</h3>
+        <p>Some games (such as Ludo Voice Party) let players talk while they play. Your microphone is used only when you turn it on or grant microphone permission, and your voice goes to the other players in that game in real time. <strong>We do not record, store, or listen back to voice audio.</strong> You can turn your microphone off at any time in the game or in your device settings.</p>
+        <p class="muted">Please remember: other players hear what you say while your microphone is on, and we cannot control what another player does on their own device.</p>
+        <h3>Text chat</h3>
+        <p>Chat messages you send are shown to the other players in that game or room. Chat is for talking about the game. Do not share your full name, address, school, phone number, passwords, or other personal information in chat, and do not ask other players for theirs.</p>
+        <p>We may process chat and multiplayer activity to keep games safe — for example, to investigate abuse or cheating reports and to block accounts that break the rules.</p>
+      </section>
+
+      <section id="children">
+        <h2><span class="num">4</span>Children &amp; parent consent</h2>
+        <h3>ABC Balloon Pop</h3>
+        <p>ABC Balloon Pop is a learning game designed for young children (about ages 3&ndash;7). It has <strong>no chat, no voice chat, and no ads</strong>.</p>
+        <p>A child may play as a guest. <strong>Google sign-in and cloud save for a child must only be used with the consent of a parent or legal guardian.</strong> If you are a parent or guardian and you do not want your child&rsquo;s progress saved to an account, please use guest play on your own device instead.</p>
+        <h3>Our other games</h3>
+        <p>Games with chat, voice, or city-driving content — including Ludo Voice Party, Free City Life, Lucknow City Life, and Lucknow City Life 3D — are <strong>not designed for young children</strong>. If you are below the age at which you can legally consent to data processing in your country, you may use these games only with a parent or guardian&rsquo;s permission and supervision.</p>
+        <h3>Parents&rsquo; choices</h3>
+        <p>A parent or guardian may at any time:</p>
+        <ul>
+          <li>ask what data we hold about their child;</li>
+          <li>ask us to correct or delete that data;</li>
+          <li>refuse or withdraw consent for further collection, which may mean the child can no longer use account or cloud-save features.</li>
+        </ul>
+        <p>Contact us using the email in <a href="#contact">Section 12</a>. If we learn that we have collected personal data from a child without the required parent or guardian consent, we will delete that data.</p>
+      </section>
+
+      <section id="use">
+        <h2><span class="num">5</span>How we use data</h2>
+        <p>We use the data described in this policy only to:</p>
+        <ul>
+          <li>sign you in and keep your account and saved progress working;</li>
+          <li>run gameplay, virtual coins, friends, chat, voice, and multiplayer features;</li>
+          <li>keep games safe and fair, including preventing cheating, abuse, and fraud;</li>
+          <li>fix bugs and improve game performance and quality;</li>
+          <li>answer your support, privacy, and deletion requests;</li>
+          <li>meet legal obligations where they apply to us.</li>
+        </ul>
+        <p><strong>We do not sell your personal data.</strong> We do not use your data for advertising targeting, because our games currently show no third-party ads (see <a href="#ads-coins">Section 7</a>).</p>
+      </section>
+
+      <section id="providers">
+        <h2><span class="num">6</span>Service providers</h2>
+        <p>We use a small number of trusted providers to run the games. They process data on our behalf, or as part of their own service, under their own privacy policies:</p>
+        <h3>Google Firebase</h3>
+        <p>We use Google Firebase for sign-in (including Google sign-in and guest IDs), cloud save, and multiplayer data such as progress, coins, and friends. This means your account and game data are stored on Google&rsquo;s servers, which may be located outside your country. Google&rsquo;s handling of this data is described in the Google Privacy Policy.</p>
+        <h3>itch.io</h3>
+        <p>Our games are published and played on itch.io. When you visit or play on itch.io, itch.io collects data about your visit under its own policy — see the <a href="https://itch.io/docs/legal/privacy-policy" target="_blank" rel="noopener">itch.io Privacy Policy</a>. Your itch.io account (if you have one) is separate from your in-game account.</p>
+        <h3>Other disclosures</h3>
+        <p>We may disclose data if the law requires it, or if it is necessary to protect the safety of players or our rights — for example, in response to a valid legal request. If ownership of Aicutie Games ever changes, player data may transfer to the new owner, who must continue to honour this policy or tell you about any change.</p>
+      </section>
+
+      <section id="ads-coins">
+        <h2><span class="num">7</span>Ads &amp; virtual coins</h2>
+        <h3>Ads are currently off</h3>
+        <p>As of the effective date of this policy, <strong>our games do not display third-party advertisements</strong>, and we do not share your data with advertising networks. If we ever introduce ads, we will update this policy first and explain what data the ad provider would collect, and we will ask for consent where the law requires it — including extra protections for children.</p>
+        <h3>Virtual coins</h3>
+        <p>Coins and similar items inside our games are <strong>virtual only</strong>. They have no real-money value, cannot be withdrawn, exchanged for cash, or transferred outside the game, and they may be adjusted or removed if obtained through cheating or a bug.</p>
+      </section>
+
+      <section id="retention">
+        <h2><span class="num">8</span>Keeping &amp; protecting data</h2>
+        <h3>How long we keep data</h3>
+        <p>We keep account and gameplay data for as long as your account is active and the data is needed to provide the game — for example, so your progress and coins are still there when you return. When you ask us to delete your data (see <a href="#delete">Section 10</a>), or when data is no longer needed, we delete it or anonymise it, except where we must keep a limited record to meet a legal obligation or resolve a safety issue.</p>
+        <h3>How we protect data</h3>
+        <p>We use Firebase authentication and access controls designed so that each player can access only their own saved data, along with the security measures provided by Google and itch.io for their platforms. No online service can promise perfect security, so please protect your own Google account with a strong password and two-step verification, and never share your login with anyone.</p>
+      </section>
+
+      <section id="rights">
+        <h2><span class="num">9</span>Your rights</h2>
+        <p>Depending on where you live, privacy laws give you rights over your personal data. You can exercise any of these by emailing us (see <a href="#contact">Section 12</a>) — we may need to verify your identity first, so that we only act on requests from the account owner or a child&rsquo;s parent or guardian.</p>
+
+        <div class="rights">
+          <div class="right">
+            <h3>India — DPDP Act</h3>
+            <ul>
+              <li>Ask for a summary of your personal data we process and who we have shared it with</li>
+              <li>Ask us to correct, complete, update, or erase your data</li>
+              <li>Withdraw consent you previously gave</li>
+              <li>Raise a grievance with us, and nominate someone to exercise your rights if you cannot</li>
+            </ul>
+            <p class="muted">For a child (under 18 in India), these rights are exercised by a parent or lawful guardian, and we do not use children&rsquo;s data for tracking, behavioural monitoring, or targeted advertising.</p>
+          </div>
+          <div class="right">
+            <h3>Europe &amp; UK — GDPR</h3>
+            <ul>
+              <li>Access your data and receive a copy</li>
+              <li>Have inaccurate data corrected, or your data erased</li>
+              <li>Restrict or object to certain processing</li>
+              <li>Receive your data in a portable format, where applicable</li>
+              <li>Withdraw consent at any time, where processing is based on consent</li>
+              <li>Complain to your local data protection authority</li>
+            </ul>
+          </div>
+          <div class="right">
+            <h3>United States — COPPA &amp; state laws</h3>
+            <ul>
+              <li>For a child under 13, a parent can review the child&rsquo;s data, ask us to delete it, and refuse further collection</li>
+              <li>Depending on your state, you may also have rights to know, correct, and delete your data, and to opt out of its sale — we do not sell personal data</li>
+            </ul>
+          </div>
+          <div class="right">
+            <h3>Everywhere</h3>
+            <ul>
+              <li>Ask what data we hold about you</li>
+              <li>Ask us to fix or delete it</li>
+              <li>Ask a question or raise a concern about privacy</li>
+            </ul>
+            <p class="muted">We will not treat you unfairly for exercising your privacy rights, though deleting account data means your saved progress and coins will be gone.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="delete">
+        <h2><span class="num">10</span>Delete your account &amp; data</h2>
+        <p>You can ask us to delete your Aicutie Games account and personal data at any time. There is no charge for this.</p>
+        <ol class="steps">
+          <li><p>Email us at <a href="mailto:jaskaransinghrathore5233@gmail.com?subject=Delete%20my%20Aicutie%20Games%20data">jaskaransinghrathore5233@gmail.com</a> with the subject <strong>&ldquo;Delete my Aicutie Games data&rdquo;</strong>.</p></li>
+          <li><p>In the email, tell us the <strong>email address you used for Google sign-in</strong> (or your guest ID / player name, if you played as a guest) and <strong>which game(s)</strong> you played. If the request is for a child, please say that you are the parent or guardian.</p></li>
+          <li><p>We may reply to verify that the request really comes from you, so nobody else can delete your account. We will never ask for your password or a one-time code.</p></li>
+          <li><p>Once verified, we will delete your account data — including your sign-in details, saved progress, coins, and friends list — and confirm by email. We aim to complete verified requests <strong>within 30 days</strong>.</p></li>
+        </ol>
+        <div class="callout warn">
+          <p><strong>Please note:</strong> deletion is permanent. Your progress, coins, and friends list cannot be restored afterwards. Deleting your game data does not delete your Google account or your itch.io account — those are controlled by Google and itch.io, and you can manage them in their settings.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="mailto:jaskaransinghrathore5233@gmail.com?subject=Delete%20my%20Aicutie%20Games%20data&amp;body=Hello%20Aicutie%20Games%2C%0A%0APlease%20delete%20my%20account%20and%20personal%20data.%0A%0AGame(s)%20I%20played%3A%20%0AEmail%20used%20for%20Google%20sign-in%20(or%20guest%20ID%20%2F%20player%20name)%3A%20%0A%0AThank%20you.">Email a deletion request</a>
+          <button class="btn btn-secondary" type="button" id="copyEmail">Copy email address</button>
+          <span class="copied" id="copiedMsg" role="status" aria-live="polite">Copied</span>
+        </div>
+      </section>
+
+      <section id="changes">
+        <h2><span class="num">11</span>Changes to this policy</h2>
+        <p>We may update this policy when our games or the law change — for example, if we add ads, payments, or a new feature that uses data in a new way. When we do, we will change the &ldquo;Last updated&rdquo; date at the top of this page, and for important changes we will give notice inside the affected game where we reasonably can. Continuing to play after an update means the updated policy applies to you.</p>
+      </section>
+
+      <section id="contact">
+        <h2><span class="num">12</span>Contact us</h2>
+        <p>For any privacy question, request, or grievance — including children&rsquo;s privacy and data deletion — contact <strong>Aicutie Games</strong> at:</p>
+        <p class="email-line"><a href="mailto:jaskaransinghrathore5233@gmail.com">jaskaransinghrathore5233@gmail.com</a></p>
+        <p class="muted">Please write from the email address linked to your game account where possible, and include the game name and your player name or guest ID, so we can find your data and help you faster.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>Aicutie Games &middot; Privacy Policy &middot; Effective 27 December 2026</p>
+    <a class="top-link" href="#top">Back to top</a>
+  </footer>
+</div>
+
+<script>
+(function () {
+  // Copy contact email
+  var btn = document.getElementById('copyEmail');
+  var msg = document.getElementById('copiedMsg');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var email = 'jaskaransinghrathore5233@gmail.com';
+      function done() {
+        msg.classList.add('show');
+        setTimeout(function () { msg.classList.remove('show'); }, 2200);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done, function () { fallback(); });
+      } else { fallback(); }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = email;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'absolute';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  // Highlight current section in contents
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  var map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          links.forEach(function (a) { a.classList.remove('active'); });
+          var link = map[entry.target.id];
+          if (link) link.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    Object.keys(map).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
